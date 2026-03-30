@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Zora Media</title>
+<link rel="icon" type="image/jpg" href="assets/logo.jpg"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <a href="#" class="nav-logo" onclick="showPage('home',this);return false"><img src="assets/logo.jpg" alt="Zora Media"/></a>
+  <ul class="nav-center">
+    <li><a href="#" class="active" data-page="home" onclick="showPage('home',this);return false">Home</a></li>
+    <li><a href="#" data-page="about" onclick="showPage('about',this);return false">About</a></li>
+    <li><a href="#" data-page="portfolio" onclick="showPage('portfolio',this);return false">Portfolio</a></li>
+    <li><a href="#" data-page="services" onclick="showPage('services',this);return false">Services</a></li>
+    <li><a href="#" data-page="contact" onclick="showPage('contact',this);return false">Contact</a></li>
+  </ul>
+  <a href="#" class="nav-cta" onclick="showPage('contact');return false">Start a Project</a>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-canvas">
+      <div class="hero-grid-lines"></div>
+      <div class="hero-orb"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-l">
+        <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span> New-Age Media Agency</div>
+        <h1 class="hero-h">
+          <span class="hero-h-line l1"><span class="hero-h-word">Craft</span></span>
+          <span class="hero-h-line l2"><span class="hero-h-word">High-Impact</span></span>
+          <span class="hero-h-line l3"><span class="hero-h-word" style="color:#C2F542">Narratives.</span></span>
+        </h1>
+        <p class="hero-pos">A new-age media agency crafting high-impact digital narratives for brands that want to be seen, remembered, and chosen.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn-plum" onclick="showPage('contact');return false">Start a Project</a>
+          <a href="#" class="btn-ghost-wh" onclick="showPage('portfolio');return false">View Our Work</a>
+        </div>
+      </div>
+      <div class="hero-r">
+        <div class="hero-stats">
+          <div class="hstat"><div class="hstat-n">120+</div><div class="hstat-l">Brands Elevated</div></div>
+          <div class="hstat"><div class="hstat-n">8+</div><div class="hstat-l">Years Active</div></div>
+          <div class="hstat"><div class="hstat-n">94%</div><div class="hstat-l">Client Retention</div></div>
+          <div class="hstat"><div class="hstat-n">3×</div><div class="hstat-l">Avg. Engagement Lift</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bottom">
+      <div class="hero-clients">
+        <span>Trusted by</span>
+        <div class="hero-client-list">
+          <span>Azorte</span><span>Flipkart Health+</span><span>HCL</span><span>SNU Chennai</span>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="scroll-pulse"></div>
+        Scroll to explore
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div style="background:#110C1E;padding:16px 0;overflow:hidden;border-top:1px solid rgba(194,245,66,.1);border-bottom:1px solid rgba(194,245,66,.1)">
+    <div style="display:flex;animation:ticker 22s linear infinite;white-space:nowrap">
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Brand Identity</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Content Production</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Creative Direction</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Influencer Marketing</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Brand Positioning</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Brand Identity</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Content Production</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Creative Direction</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Influencer Marketing</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;letter-spacing:.14em;color:rgba(255,255,255,.25);padding:0 36px;flex-shrink:0">Brand Positioning</span>
+      <span style="font-family:'Syne',sans-serif;font-size:1rem;color:#C2F542;padding:0 36px;flex-shrink:0">✦</span>
+    </div>
+  </div>
+
+  <!-- WHAT WE DO GRID -->
+  <section class="services-grid-home">
+    <div class="sgh-head r">
+      <div>
+        <p class="tag">What We Do</p>
+        <h2 class="h2">Four ways we make<br>brands <em>unforgettable.</em></h2>
+      </div>
+      <p class="sgh-note">Every service is built for one outcome — your brand becoming impossible to ignore.</p>
+    </div>
+    <div class="sgh-grid">
+      <div class="sgh-card r r-delay-1">
+        <div class="sgh-icon">🤝</div>
+        <div class="sgh-title">Influencer Marketing</div>
+        <p class="sgh-desc">End-to-end campaign execution with carefully curated creators who genuinely align with your brand.</p>
+      </div>
+      <div class="sgh-card r r-delay-2">
+        <div class="sgh-icon">🎬</div>
+        <div class="sgh-title">Content Production</div>
+        <p class="sgh-desc">High-quality reels, photos, and brand storytelling assets crafted to perform and endure.</p>
+      </div>
+      <div class="sgh-card r r-delay-3">
+        <div class="sgh-icon">📈</div>
+        <div class="sgh-title">Social Media Strategy</div>
+        <p class="sgh-desc">Platform-specific strategies designed for real growth, genuine engagement, and community building.</p>
+      </div>
+      <div class="sgh-card r r-delay-4">
+        <div class="sgh-icon">✦</div>
+        <div class="sgh-title">Brand Positioning</div>
+        <p class="sgh-desc">Helping brands define exactly how they show up, stand out, and stay remembered.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED WORK -->
+  <section class="feat-work">
+    <div class="fw-head r">
+      <p class="tag">Featured Work</p>
+      <h2 class="h2">Stories we're proud<br>to have <em>told.</em></h2>
+    </div>
+    <div class="fw-grid r">
+      <div class="fw-card">
+        <div class="fw-inner">
+          <div class="fw-bg fw-bg-1"></div>
+          <div class="fw-shade"></div>
+          <div class="fw-arrow">↗</div>
+          <div class="fw-content">
+            <p class="fw-cat">Real Estate · Brand Storytelling</p>
+            <h3 class="fw-title">Banyan Tree Realty</h3>
+          </div>
+        </div>
+      </div>
+      <div class="fw-card">
+        <div class="fw-inner">
+          <div class="fw-bg fw-bg-2"></div>
+          <div class="fw-shade"></div>
+          <div class="fw-arrow">↗</div>
+          <div class="fw-content">
+            <p class="fw-cat">Mobility · Digital Campaign</p>
+            <h3 class="fw-title">Drive Lah, Singapore</h3>
+          </div>
+        </div>
+      </div>
+      <div class="fw-card">
+        <div class="fw-inner">
+          <div class="fw-bg fw-bg-3"></div>
+          <div class="fw-shade"></div>
+          <div class="fw-arrow">↗</div>
+          <div class="fw-content">
+            <p class="fw-cat">Editorial · Publishing</p>
+            <h3 class="fw-title">Just Urbane Magazine</h3>
+          </div>
+        </div>
+      </div>
+      <div class="fw-card">
+        <div class="fw-inner">
+          <div class="fw-bg fw-bg-4"></div>
+          <div class="fw-shade"></div>
+          <div class="fw-arrow">↗</div>
+          <div class="fw-content">
+            <p class="fw-cat">Brand & Social Copywriting</p>
+            <h3 class="fw-title">Azorte · Flipkart Health+ · HCL · SNU</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="fw-more r">
+      <a href="#" class="btn-outline" onclick="showPage('portfolio');return false">View Full Portfolio →</a>
+    </div>
+  </section>
+
+  <!-- FOUNDER STRIP -->
+  <section class="founder-strip r">
+    <div class="fs-l">
+      <p class="fs-label">Founder Highlight</p>
+      <h2 class="fs-name">Gayatri Muley</h2>
+      <div class="fs-roles">
+        <span class="fs-role">Content Creator</span>
+        <span class="fs-role">Strategist</span>
+        <span class="fs-role">Founder</span>
+      </div>
+    </div>
+    <div class="fs-r">
+      <p class="fs-quote">"With a deep understanding of culture, audience behavior, and digital storytelling — led with intent, clarity, and creative direction."</p>
+      <a href="#" class="btn-wh" onclick="showPage('about');return false">Read More →</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="ft-logo"><img src="assets/logo.jpg" alt="Zora Media"/></div>
+    <p class="ft-copy">© 2025 Zora Media. All rights reserved.</p>
+    <ul class="ft-links">
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">Behance</a></li>
+    </ul>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     ABOUT PAGE
+══════════════════════════════════════════ -->
+<div class="page" id="page-about">
+  <section id="about-page">
+
+    <div class="about-hero">
+      <div class="ah-l r">
+        <p class="ah-tag">About Zora Media</p>
+        <h1 class="ah-h">More than<br>just <em>visibility.</em></h1>
+      </div>
+      <p class="ah-r r">We combine storytelling, strategy, and cultural relevance to create content that not only looks good — but performs. With a strong focus on F&B, lifestyle, and fashion, our work sits at the intersection of aesthetics and impact.</p>
+    </div>
+
+    <div class="about-body-sec">
+      <div class="ab-copy r">
+        <p>Zora Media is a new-age media and marketing agency built for brands that want more than just visibility.</p>
+        <p>We combine storytelling, strategy, and cultural relevance to create content that not only looks good — but performs.</p>
+        <p>With a strong focus on F&B, lifestyle, and fashion, our work sits at the intersection of aesthetics and impact. Every campaign we run, every piece of content we create, is built with one question at the center: <em>does this move someone to act?</em></p>
+      </div>
+      <div class="ab-right r">
+        <p class="tag" style="margin-bottom:24px">What Makes Us Different</p>
+        <div class="diffs">
+          <div class="diff">
+            <div class="diff-title"><span class="diff-dot"></span> Curated, Not Crowded</div>
+            <p class="diff-body">We work with the right creators — not just more creators. Quality of fit beats quantity of reach, every time.</p>
+          </div>
+          <div class="diff">
+            <div class="diff-title"><span class="diff-dot"></span> Strategy-First Thinking</div>
+            <p class="diff-body">Every piece of content serves a clear purpose. No random posting. No vanity metrics. Just intentional, measurable work.</p>
+          </div>
+          <div class="diff">
+            <div class="diff-title"><span class="diff-dot"></span> Founder-Led Execution</div>
+            <p class="diff-body">Every project is guided with intent, clarity, and creative direction — directly by Gayatri, not handed off to a junior.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GAYATRI -->
+    <div class="gayatri">
+      <div class="gay-l r">
+        <div class="gay-avatar-wrap">
+          <div class="gay-avatar-initial">G</div>
+        </div>
+        <div class="gay-name">Gayatri Muley</div>
+        <div class="gay-roles">
+          <span class="gay-role">Content Creator</span>
+          <span class="gay-role">Strategist</span>
+          <span class="gay-role">Founder</span>
+        </div>
+      </div>
+      <div class="gay-r r">
+        <p class="tag" style="color:var(--plum2)">About the Founder</p>
+        <div class="gay-copy">
+          <p>With a background in journalism and years of hands-on experience in media and brand collaborations, Gayatri brings a unique blend of storytelling and marketing intelligence.</p>
+          <p>Having started as one of Pune's early food and lifestyle creators, she understands both sides of the ecosystem — creation and conversion. She knows what makes audiences pause, engage, and decide.</p>
+          <p>This dual perspective — creator and strategist — is what makes Zora Media different. Not just aesthetics. Not just data. Both, always.</p>
+        </div>
+        <div class="gay-belief">"Good content doesn't just engage. It influences decisions."</div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="ft-logo"><img src="assets/logo.jpg" alt="Zora Media"/></div>
+    <p class="ft-copy">© 2025 Zora Media. All rights reserved.</p>
+    <ul class="ft-links"><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li></ul>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PORTFOLIO PAGE
+══════════════════════════════════════════ -->
+<div class="page" id="page-portfolio">
+  <section id="portfolio-page">
+
+    <div class="port-hero">
+      <div class="port-hero-inner r">
+        <div>
+          <p class="tag">Selected Work</p>
+          <h1 class="h2" style="font-size:clamp(2.8rem,6vw,6rem);letter-spacing:-.03em">A Curated<br>Body of <em>Work.</em></h1>
+        </div>
+        <p class="port-sub">Editorial writing, brand storytelling, and digital communication — across industries that demand craft and cultural intelligence.</p>
+      </div>
+    </div>
+
+    <!-- Editorial -->
+    <div class="port-section">
+      <p class="port-section-label r">Editorial & Long-Form Writing</p>
+      <div class="port-cards">
+        <div class="port-card r r-delay-1">
+          <p class="pc-cat">Real Estate · Storytelling</p>
+          <h3 class="pc-title">Banyan Tree Realty</h3>
+          <p class="pc-desc">Long-form brand narratives and editorial content positioning Banyan Tree as a premium real estate destination. Focused on lifestyle aspiration and trust-building.</p>
+          <a href="#" class="pc-link">View Work →</a>
+        </div>
+        <div class="port-card r r-delay-2">
+          <p class="pc-cat">Mobility · Singapore</p>
+          <h3 class="pc-title">Drive Lah, Singapore</h3>
+          <p class="pc-desc">Digital storytelling and editorial strategy for Southeast Asia's leading peer-to-peer car-sharing platform. Content crafted for a culturally diverse, urban audience.</p>
+          <a href="#" class="pc-link">View Work →</a>
+        </div>
+        <div class="port-card r r-delay-3">
+          <p class="pc-cat">Publishing · Lifestyle</p>
+          <h3 class="pc-title">Just Urbane Magazine</h3>
+          <p class="pc-desc">Featured editorial contributions covering F&B, lifestyle, and culture. Writing that sits at the intersection of personal voice and editorial rigour.</p>
+          <a href="#" class="pc-link">View Work →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Brand & Social -->
+    <div class="port-section" style="background:var(--dust)">
+      <p class="port-section-label r">Brand & Social Copywriting</p>
+      <div class="port-cards">
+        <div class="port-card r r-delay-1" style="background:var(--white)">
+          <p class="pc-cat">Fashion & Retail</p>
+          <h3 class="pc-title">Azorte</h3>
+          <p class="pc-desc">Social-first copywriting and campaign messaging for Reliance's premium fashion brand. Tone-of-voice development and ongoing content strategy.</p>
+        </div>
+        <div class="port-card r r-delay-2" style="background:var(--white)">
+          <p class="pc-cat">Health & Wellness</p>
+          <h3 class="pc-title">Flipkart Health+</h3>
+          <p class="pc-desc">Brand communication and social content for Flipkart's health marketplace. Translating complex wellness propositions into clear, compelling copy.</p>
+        </div>
+        <div class="port-card r r-delay-3" style="background:var(--white)">
+          <p class="pc-cat">Tech & Events</p>
+          <h3 class="pc-title">HCL Concerts</h3>
+          <p class="pc-desc">Campaign copywriting and event communication for HCL's cultural initiatives. Building excitement and driving attendance through intentional storytelling.</p>
+        </div>
+        <div class="port-card r r-delay-1" style="background:var(--white)">
+          <p class="pc-cat">Education · Institution</p>
+          <h3 class="pc-title">SNU Chennai</h3>
+          <p class="pc-desc">Digital brand voice and content strategy for Shiv Nadar University. Making academic excellence feel approachable, aspirational, and human.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Approach -->
+    <div class="approach-strip r">
+      <p class="approach-label">Our Approach</p>
+      <div class="approach-words">
+        <span class="approach-word">Clarity.</span>
+        <span class="approach-word">Relevance.</span>
+        <span class="approach-word">Intent.</span>
+      </div>
+    </div>
+
+    <!-- Case Studies Teaser -->
+    <div class="case-studies">
+      <div class="cs-head r">
+        <p class="tag">Case Studies</p>
+        <h2 class="h2">Deeper dives<br>coming <em>soon.</em></h2>
+      </div>
+      <div class="cs-grid">
+        <div class="cs-card r r-delay-1">
+          <div class="cs-num">01</div>
+          <p class="cs-cat">Real Estate · Brand</p>
+          <h3 class="cs-title">How we helped Banyan Tree Realty own the premium narrative</h3>
+          <p class="cs-desc">A full breakdown of strategy, content pillars, and the editorial approach that drove a 3× increase in qualified leads.</p>
+          <span class="cs-coming">Coming Soon</span>
+        </div>
+        <div class="cs-card r r-delay-2">
+          <div class="cs-num">02</div>
+          <p class="cs-cat">Mobility · Campaign</p>
+          <h3 class="cs-title">Localizing Drive Lah's voice for a Southeast Asian audience</h3>
+          <p class="cs-desc">Cross-cultural storytelling, tone calibration, and content that resonated across a diverse, fast-moving market.</p>
+          <span class="cs-coming">Coming Soon</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <footer>
+    <div class="ft-logo"><img src="assets/logo.jpg" alt="Zora Media"/></div>
+    <p class="ft-copy">© 2025 Zora Media. All rights reserved.</p>
+    <ul class="ft-links"><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li></ul>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SERVICES PAGE
+══════════════════════════════════════════ -->
+<div class="page" id="page-services">
+  <section id="services-page">
+
+    <div class="srv-hero">
+      <div class="srv-hero-inner">
+        <div class="r">
+          <p class="tag" style="color:var(--plum2)">What We Do</p>
+          <h1 class="h2" style="color:var(--white);font-size:clamp(2.8rem,6vw,6rem);letter-spacing:-.03em">Services that<br>move the <em style="color:var(--plum2)">needle.</em></h1>
+        </div>
+        <p class="srv-hero-r r">Every service is designed around a single goal — making your brand impossible to ignore, in the spaces where your audience actually lives.</p>
+      </div>
+    </div>
+
+    <div class="srv-full-list" style="padding-top:0;padding-bottom:0">
+      <div class="srv-item r">
+        <span class="si-num">01</span>
+        <div class="si-body">
+          <h2 class="si-title">Influencer Marketing</h2>
+          <p class="si-desc">End-to-end campaign execution with carefully curated creators. We don't work with creators because they have big numbers — we work with them because they have the right audience, the right voice, and the right fit for your brand.</p>
+          <div class="si-tags"><span class="si-tag">Creator Strategy</span><span class="si-tag">Campaign Execution</span><span class="si-tag">Performance Tracking</span><span class="si-tag">Micro & Macro Influencers</span></div>
+        </div>
+        <span class="si-arrow">→</span>
+      </div>
+      <div class="srv-item r">
+        <span class="si-num">02</span>
+        <div class="si-body">
+          <h2 class="si-title">Content Production</h2>
+          <p class="si-desc">High-quality reels, photos, and brand storytelling assets that look beautiful and convert. We handle ideation, scripting, production coordination, and delivery — so you get content that's ready to publish and built to perform.</p>
+          <div class="si-tags"><span class="si-tag">Reels & Short-Form</span><span class="si-tag">Photography</span><span class="si-tag">Brand Films</span><span class="si-tag">Copywriting</span></div>
+        </div>
+        <span class="si-arrow">→</span>
+      </div>
+      <div class="srv-item r">
+        <span class="si-num">03</span>
+        <div class="si-body">
+          <h2 class="si-title">Social Media Strategy</h2>
+          <p class="si-desc">Platform-specific strategies designed for growth and engagement — not just vanity metrics. We build content calendars, community playbooks, and always-on content systems that make your brand feel consistently present and relevant.</p>
+          <div class="si-tags"><span class="si-tag">Platform Strategy</span><span class="si-tag">Content Calendars</span><span class="si-tag">Community Building</span><span class="si-tag">Analytics</span></div>
+        </div>
+        <span class="si-arrow">→</span>
+      </div>
+      <div class="srv-item r">
+        <span class="si-num">04</span>
+        <div class="si-body">
+          <h2 class="si-title">Brand Positioning</h2>
+          <p class="si-desc">Helping brands define how they show up and stay remembered. We dig into your category, audience, and cultural moment to find the position that's uniquely yours — then build the messaging and visual language that expresses it.</p>
+          <div class="si-tags"><span class="si-tag">Positioning Strategy</span><span class="si-tag">Messaging Architecture</span><span class="si-tag">Brand Voice</span><span class="si-tag">Identity</span></div>
+        </div>
+        <span class="si-arrow">→</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- HOW WE WORK -->
+  <div class="how-we-work">
+    <div class="hww-head r">
+      <div>
+        <p class="tag">How We Work</p>
+        <h2 class="h2">A clear process.<br>No <em>black boxes.</em></h2>
+      </div>
+    </div>
+    <div class="hww-steps r">
+      <div class="hww-step">
+        <div class="hww-step-bar"></div>
+        <div class="hww-n">01</div>
+        <h3 class="hww-title">Understand the Brand</h3>
+        <p class="hww-desc">We immerse in your brand, audience, category, and competitive landscape to find the real opportunity before we do anything else.</p>
+        <span class="hww-sep">→</span>
+      </div>
+      <div class="hww-step">
+        <div class="hww-step-bar"></div>
+        <div class="hww-n">02</div>
+        <h3 class="hww-title">Build the Strategy</h3>
+        <p class="hww-desc">A clear creative strategy — positioning, voice, channels, content pillars — that everyone aligns on before a single piece is made.</p>
+        <span class="hww-sep">→</span>
+      </div>
+      <div class="hww-step">
+        <div class="hww-step-bar"></div>
+        <div class="hww-n">03</div>
+        <h3 class="hww-title">Execute with Creators</h3>
+        <p class="hww-desc">We bring in the right creators and production partners, managing everything end-to-end so you get output without the operational chaos.</p>
+        <span class="hww-sep">→</span>
+      </div>
+      <div class="hww-step">
+        <div class="hww-step-bar"></div>
+        <div class="hww-n">04</div>
+        <h3 class="hww-title">Optimize for Performance</h3>
+        <p class="hww-desc">We track, learn, and refine. Your creative investment should compound — and we make sure it does, campaign after campaign.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="ft-logo"><img src="assets/logo.jpg" alt="Zora Media"/></div>
+    <p class="ft-copy">© 2025 Zora Media. All rights reserved.</p>
+    <ul class="ft-links"><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li></ul>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════
+     CONTACT PAGE
+══════════════════════════════════════════ -->
+<div class="page" id="page-contact">
+  <section id="contact-page">
+
+    <div class="contact-hero">
+      <div class="r">
+        <p class="tag">Let's Talk</p>
+        <h1 class="ch-h">Build Something<br>That <em>Stands Out.</em></h1>
+      </div>
+      <div class="ch-r r">
+        <p class="ch-note">Whether you're launching, scaling, or repositioning — let's create something meaningful together. We respond to all serious inquiries within 48 hours.</p>
+      </div>
+    </div>
+
+    <div class="contact-main">
+      <div class="contact-l-side r">
+        <div class="cl-section">
+          <p class="cl-label">Email</p>
+          <p class="cl-val">
+            <a href="/cdn-cgi/l/email-protection#81e9e4ededeec1fbeef3e0ece4e5e8e0afe2ee"><span class="__cf_email__" data-cfemail="177f727b7b78576d7865767a72737e76397478">[email&#160;protected]</span></a><br>
+            <a href="/cdn-cgi/l/email-protection#86e1e7ffe7f2f4efebc6fce9f4e7ebe3e2efe7a8e5e9a8efe8"><span class="__cf_email__" data-cfemail="abcccad2cadfd9c2c6ebd1c4d9cac6cecfc2ca85c8c485c2c5">[email&#160;protected]</span></a>
+          </p>
+        </div>
+        <div class="cl-section">
+          <p class="cl-label">Phone</p>
+          <p class="cl-val"><a href="tel:+917020016772">+91 70200 16772</a></p>
+        </div>
+        <div class="cl-section">
+          <p class="cl-label">Based In</p>
+          <p class="cl-val">Pune, India<br>Working Globally</p>
+        </div>
+        <div class="cl-section">
+          <p class="cl-label">Availability</p>
+          <p class="cl-val">Now accepting select projects for Q3 2025</p>
+        </div>
+        <div class="cl-section">
+          <p class="cl-label">Follow Along</p>
+          <p class="cl-val">
+            <a href="#">Instagram</a> &nbsp;·&nbsp;
+            <a href="#">LinkedIn</a> &nbsp;·&nbsp;
+            <a href="#">Behance</a>
+          </p>
+        </div>
+        <div style="margin-top:48px;padding:28px;background:var(--dust);border-left:3px solid var(--plum)">
+          <p style="font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--ink);line-height:1.65">"Good content doesn't just engage. It influences decisions."</p>
+          <p style="font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--plum);margin-top:12px">— Gayatri Muley, Founder</p>
+        </div>
+      </div>
+      <div class="contact-r-side r">
+        <form onsubmit="handleCF(event)">
+          <div class="cf-row">
+            <div class="cf-group"><label>First Name</label><input type="text" placeholder="Priya"/></div>
+            <div class="cf-group"><label>Last Name</label><input type="text" placeholder="Sharma"/></div>
+          </div>
+          <div class="cf-group"><label>Email Address</label><input type="email" placeholder="priya@yourbrand.com"/></div>
+          <div class="cf-group"><label>Brand / Company</label><input type="text" placeholder="Your Brand Name"/></div>
+          <div class="cf-group">
+            <label>Service Interest</label>
+            <select>
+              <option value="">Select a service...</option>
+              <option>Influencer Marketing</option>
+              <option>Content Production</option>
+              <option>Social Media Strategy</option>
+              <option>Brand Positioning</option>
+              <option>Multiple Services</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="cf-group">
+            <label>Tell Us About Your Project</label>
+            <textarea placeholder="Share your goals, timeline, and any context that helps us understand what you're building..."></textarea>
+          </div>
+          <button type="submit" class="cf-submit">Send Inquiry →</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- CASE STUDIES ON CONTACT -->
+    <div class="cs-on-contact">
+      <div class="r">
+        <p class="tag">Case Studies</p>
+        <h2 class="h2">See how we work<br><em>in practice.</em></h2>
+      </div>
+      <div class="csc-grid">
+        <div class="csc-card r r-delay-1">
+          <div class="csc-icon">🏡</div>
+          <h3 class="csc-title">Banyan Tree Realty</h3>
+          <p class="csc-desc">Brand narrative development and editorial strategy for a premium real estate client — building trust, aspiration, and qualified reach.</p>
+          <span class="csc-badge">Case Study Coming Soon</span>
+        </div>
+        <div class="csc-card r r-delay-2">
+          <div class="csc-icon">🚗</div>
+          <h3 class="csc-title">Drive Lah, Singapore</h3>
+          <p class="csc-desc">Cross-cultural content strategy and editorial for a high-growth Southeast Asian mobility brand. Tone, localisation, and conversion-focused storytelling.</p>
+          <span class="csc-badge">Case Study Coming Soon</span>
+        </div>
+        <div class="csc-card r r-delay-3">
+          <div class="csc-icon">✦</div>
+          <h3 class="csc-title">Multi-Brand Campaigns</h3>
+          <p class="csc-desc">Social copywriting and brand voice work across Azorte, Flipkart Health+, HCL Concerts, and SNU — adapting style and strategy per category.</p>
+          <span class="csc-badge">Case Study Coming Soon</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <footer>
+    <div class="ft-logo"><img src="assets/logo.jpg" alt="Zora Media"/></div>
+    <p class="ft-copy">© 2025 Zora Media. All rights reserved.</p>
+    <ul class="ft-links"><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li></ul>
+  </footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
